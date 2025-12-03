@@ -373,8 +373,9 @@ export function QuoteForm() {
                                     <div className="flex items-start space-x-3 p-4 bg-primary/5 rounded-lg border border-primary/10">
                                         <Info className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                                         <p className="text-sm text-muted-foreground">
-                                            Esta cotización es un estimado preliminar basado en los datos proporcionados.
-                                            Un especialista técnico validará las condiciones en sitio para confirmar el precio final.
+                                            <div className="text-sm text-muted-foreground max-w-md mx-auto">
+                                                *Esta es una estimación preliminar. Un especialista de CrystalDroneMX se pondrá en contacto contigo al número <strong>{formData.phone}</strong> para confirmar detalles y agendar una visita técnica.
+                                            </div>
                                         </p>
                                     </div>
 

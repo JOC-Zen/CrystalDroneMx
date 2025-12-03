@@ -75,7 +75,7 @@ export default function ContactPage() {
                                     </div>
                                     <div>
                                         <h3 className="font-bold">Email</h3>
-                                        <p className="text-muted-foreground">contacto@hightcleanmx.com</p>
+                                        <p className="text-muted-foreground">contacto@crystaldronemx.com</p>
                                     </div>
                                 </CardContent>
                             </Card>

@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hight Clean Mx - Limpieza con Drones",
+  title: "CrystalDroneMX - Limpieza con Drones",
   description: "Servicios profesionales de limpieza de exteriores con drones.",
 };
 

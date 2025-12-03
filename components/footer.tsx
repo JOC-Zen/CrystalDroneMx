@@ -12,7 +12,7 @@ export function Footer() {
                         <Link href="/" className="flex items-center space-x-2">
                             <Drone className="h-8 w-8 text-primary" />
                             <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
-                                Hight Clean Mx
+                                CrystalDroneMX
                             </span>
                         </Link>
                         <p className="text-muted-foreground text-sm">
@@ -45,7 +45,7 @@ export function Footer() {
                         <ul className="space-y-2 text-sm text-muted-foreground">
                             <li>Av. Reforma 222, CDMX</li>
                             <li>+52 (55) 1234-5678</li>
-                            <li>contacto@hightcleanmx.com</li>
+                            <li>contacto@crystaldronemx.com</li>
                         </ul>
                         <div className="flex space-x-4 mt-6">
                             <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="h-5 w-5" /></a>
@@ -58,7 +58,7 @@ export function Footer() {
 
                 <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
                     <p className="text-sm text-muted-foreground">
-                        © {new Date().getFullYear()} Hight Clean Mx. Todos los derechos reservados.
+                        © {new Date().getFullYear()} CrystalDroneMX. Todos los derechos reservados.
                     </p>
                     <div className="flex space-x-6 text-sm text-muted-foreground">
                         <a href="#" className="hover:text-primary transition-colors">Privacidad</a>

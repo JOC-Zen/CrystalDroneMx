@@ -27,7 +27,7 @@ export function Navbar() {
                         <Link href="/" className="flex items-center space-x-2">
                             <Drone className="h-8 w-8 text-primary" />
                             <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
-                                Hight Clean Mx
+                                CrystalDroneMX
                             </span>
                         </Link>
                     </div>

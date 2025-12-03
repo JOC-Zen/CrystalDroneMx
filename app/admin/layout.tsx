@@ -23,7 +23,7 @@ export default function AdminLayout({
             {/* Sidebar */}
             <aside className="w-64 border-r border-white/10 bg-card hidden md:flex flex-col">
                 <div className="p-6 border-b border-white/10">
-                    <h2 className="text-2xl font-bold text-primary">HightAdmin</h2>
+                    <h2 className="text-2xl font-bold text-primary">CrystalAdmin</h2>
                 </div>
                 <nav className="flex-1 p-4 space-y-2">
                     {sidebarItems.map((item) => (
